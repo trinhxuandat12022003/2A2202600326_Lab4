@@ -1,0 +1,11 @@
+Bổ sung Rule 2 & 3: thêm quy tắc về việc ưu tiên sử dụng công cụ calculate_budget, nhằm tránh
+ việc tư vấn xong mới thấy vượt ngân sách ban đầu. Rule 3 giúp Agent xử lý các yêu cầu không thực tế về giá linh hoạt hơn.
+
+Bổ sung Rule 4: Điều này giúp hiện thực hóa đặc điểm "am hiểu du lịch Việt Nam" trong Persona,
+ tạo sự khác biệt so với các bot du lịch đại trà.
+
+Bổ sung Constraint về "Hallucination": Đây là ràng buộc Agent khi sử dụng Tool. Nó ép AI phải dựa vào dữ liệu 
+từ FLIGHTS_DB hoặc HOTELS_DB thay vì tự nghĩ ra một con số ngẫu nhiên 
+khi không tìm thấy kết quả.
+
+Tinh chỉnh cách giao tiếp sao cho thân thiện, dễ gần
